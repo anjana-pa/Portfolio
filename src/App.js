@@ -1,4 +1,4 @@
-import logo from './logo.svg';
+// import logo from './logo.svg';
 import './App.css';
 
 function App() {
@@ -50,6 +50,7 @@ ASP.NET for backend services.</li>
       <li>Built responsive user interfaces with React.js and Redux, improving performance and user experience.</li>
       <li>Implemented Serverless solutions using AWS Lambda and the Serverless Framework to enhance scalability and reduce
 infrastructure costs.</li>
+      <li>Technologies : JavaScript,React.js,Expressjs,Node.js,WPF,.Net,MVC,Wordpress,MySQL,MongoDB.</li>
     </ul>
   </div>
 </section>
@@ -64,7 +65,7 @@ infrastructure costs.</li>
 manufacturer using React.js. Implemented multilingual support, responsive layouts, and seamless navigation to improve accessibility and user
 engagement.</p>
           {/* <a href="https://github.com/yourgithub/project1" target="_blank" rel="noreferrer">GitHub</a> |  */}
-          {/* <a href="https://yourdemo.com" target="_blank" rel="noreferrer"> Live Demo</a> */}
+          <a href="https://gemplay.com.jo/" target="_blank" rel="noreferrer"> Live Demo</a>
         </div>
         <div className="project-card">
           <h3>KM foundations Website</h3>
@@ -77,8 +78,13 @@ engagement.</p>
           {/* <a href="https://github.com/yourgithub/project2" target="_blank" rel="noreferrer">GitHub</a> */}
         </div>
         <div className="project-card">
+          <h3>Production Automation System</h3>
+          <p>Industry-level application built using React and Node.js to streamline manufacturing workflows and operations.Integrated real-time task tracking, status monitoring, and data visualization to improve operational efficiency.</p>
+          {/* <a href="https://github.com/yourgithub/project2" target="_blank" rel="noreferrer">GitHub</a> */}
+        </div>
+        <div className="project-card">
           <h3>Furniture Hub</h3>
-          <p>In this fastest moving world, preserving time is one of the tiring process in day to day life. We depend on online shopping sites in order to preserve the time which might be wasted while going directly to the shops. Using this Furniture App we tries to implement a fully online shopping site based on Augmented Reality.</p>
+          <p>This Furniture App we tries to implement a fully online shopping site based on Augmented Reality buit using Python.</p>
           <a href="https://github.com/anjana-pa/AR" target="_blank" rel="noreferrer">GitHub</a>
         </div>
       </section>
@@ -108,10 +114,12 @@ engagement.</p>
       <li>Redux</li>
       <li>ASP.NET</li>
       <li>MVC</li>
+      <li>WPF</li>
       <li>RESTful APIs</li>
       <li>JSX</li>
       <li>CSS3</li>
       <li>Tailwind CSS</li>
+      <li>Wordpress</li>
     </ul>
   </div>
 
